@@ -59,7 +59,7 @@
     "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
   },
   "resolutions": {
-    "glob": "^13.0.1",
+    "glob": "^14.0.8",
     "tar": "^8.0.0"
   },
   "packageManager": "yarn@4.19.0"
